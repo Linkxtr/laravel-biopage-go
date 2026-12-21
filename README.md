@@ -1,7 +1,6 @@
 # laravel-biopage-go
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/Linkxtr/laravel-biopage-go.svg)](https://pkg.go.dev/github.com/Linkxtr/laravel-biopage-go)
-[![Go Report Card](https://goreportcard.com/badge/github.com/Linkxtr/laravel-biopage-go)](https://goreportcard.com/report/github.com/Linkxtr/laravel-biopage-go)
 [![GitHub Release](https://img.shields.io/github/v/release/Linkxtr/laravel-biopage-go)](https://github.com/Linkxtr/laravel-biopage-go/releases)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/Linkxtr/laravel-biopage-go/1.x)](go.mod)
 [![License](https://img.shields.io/github/license/Linkxtr/laravel-biopage-go)](LICENSE)
