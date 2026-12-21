@@ -1,5 +1,12 @@
 # laravel-biopage-go
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/Linkxtr/laravel-biopage-go.svg)](https://pkg.go.dev/github.com/Linkxtr/laravel-biopage-go)
+[![Go Report Card](https://goreportcard.com/badge/github.com/Linkxtr/laravel-biopage-go)](https://goreportcard.com/report/github.com/Linkxtr/laravel-biopage-go)
+[![GitHub Release](https://img.shields.io/github/v/release/Linkxtr/laravel-biopage-go)](https://github.com/Linkxtr/laravel-biopage-go/releases)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/Linkxtr/laravel-biopage-go/1.x)](go.mod)
+[![License](https://img.shields.io/github/license/Linkxtr/laravel-biopage-go)](LICENSE)
+[![CI](https://github.com/Linkxtr/laravel-biopage-go/actions/workflows/ci.yml/badge.svg?branch=1.x)](https://github.com/Linkxtr/laravel-biopage-go/actions/workflows/ci.yml)
+
 A clean, modern, pure-Go branded Link-in-Bio engine with short links, scannable QR codes, retargeting pixels, and funnel analytics for **Go** and **Laravel for Go** (`go.laravel.com`), engineered with full behavioral parity to [`linkxtr/laravel-biopage`](https://github.com/Linkxtr/laravel-biopage) and [`SPEC.md`](https://github.com/Linkxtr/laravel-biopage/blob/1.x/SPEC.md).
 
 - **100% Pure Go (`CGO_ENABLED=0`)**: Zero CGo, tested with `modernc.org/sqlite` and standard `database/sql` drivers.
