@@ -1,6 +1,6 @@
 # laravel-biopage-go
 
-A clean, modern, pure-Go branded Link-in-Bio engine with short links, scannable QR codes, retargeting pixels, and funnel analytics for **Go** and **Laravel for Go** (`go.laravel.com`), engineered with full behavioral parity to [`linkxtr/laravel-biopage`](https://github.com/Linkxtr/laravel-biopage) and [`SPEC.md`](https://github.com/Linkxtr/laravel-biopage/blob/main/SPEC.md).
+A clean, modern, pure-Go branded Link-in-Bio engine with short links, scannable QR codes, retargeting pixels, and funnel analytics for **Go** and **Laravel for Go** (`go.laravel.com`), engineered with full behavioral parity to [`linkxtr/laravel-biopage`](https://github.com/Linkxtr/laravel-biopage) and [`SPEC.md`](https://github.com/Linkxtr/laravel-biopage/blob/1.x/SPEC.md).
 
 - **100% Pure Go (`CGO_ENABLED=0`)**: Zero CGo, tested with `modernc.org/sqlite` and standard `database/sql` drivers.
 - **Composed Linkxtr Stack**: Integrates [`github.com/Linkxtr/laravel-links-go`](https://github.com/Linkxtr/laravel-links-go) (`v0.1.0`) for tracked short links (`bp-*`), XSS-hardened pixels, GeoIP, UA/bot detection, and [`github.com/Linkxtr/laravel-qrcode-go`](https://github.com/Linkxtr/laravel-qrcode-go) (`v0.1.0`) for styled SVG & Data URI QR codes.
@@ -16,7 +16,7 @@ A clean, modern, pure-Go branded Link-in-Bio engine with short links, scannable 
 ## Installation
 
 ```bash
-go get github.com/Linkxtr/laravel-biopage-go@v0.1.0
+go get github.com/Linkxtr/laravel-biopage-go@v1.0.0
 ```
 
 ---
