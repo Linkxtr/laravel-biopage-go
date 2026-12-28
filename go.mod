@@ -6,7 +6,7 @@ require (
 	github.com/Linkxtr/laravel-links-go v0.1.0
 	github.com/Linkxtr/laravel-qrcode-go v0.1.0
 	github.com/google/uuid v1.6.0
-	go.laravel.com v0.3.0
+	go.laravel.com v0.4.0
 	modernc.org/sqlite v1.64.0
 )
 
